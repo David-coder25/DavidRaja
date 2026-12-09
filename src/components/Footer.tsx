@@ -1,7 +1,6 @@
 const FOOTER_LINKS = [
   { label: 'LinkedIn', href: 'https://linkedin.com/in/davidraja25' },
   { label: 'GitHub', href: 'https://github.com/David-coder25' },
-  { label: 'LeetCode', href: 'https://leetcode.com/u/david_72' },
   { label: 'Email', href: 'mailto:davidraja4013@gmail.com' },
 ];
 
@@ -37,7 +36,7 @@ export default function Footer() {
               Full-Stack Developer
             </div>
             <p style={{ fontSize: '13px', color: '#6b7394', lineHeight: 1.7, maxWidth: '260px' }}>
-              Building enterprise web applications with React, TypeScript, Node.js and API-driven systems.
+              Building ERP, lifecycle and inspection platforms with React, TypeScript, Node.js and scalable databases.
             </p>
           </div>
 

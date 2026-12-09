@@ -3,38 +3,39 @@ import { useInView } from '../hooks/useInView';
 const SKILL_GROUPS = [
   {
     label: 'Frontend',
-    core: ['React.js', 'TypeScript', 'JavaScript'],
+    core: ['React.js', 'TypeScript', 'Next.js', 'JavaScript'],
     secondary: [
-      'React Router', 'TanStack Query', 'React Native', 'HTML5', 'CSS3',
-      'Lazy Loading', 'Code Splitting', 'Pagination', 'Infinite Scrolling',
-      'Debouncing', 'Throttling',
+      'Redux', 'TanStack Query', 'React Native', 'Expo', 'React Router',
+      'Responsive Development', 'Component Architecture', 'State Management',
+      'Code Splitting', 'Pagination',
     ],
   },
   {
     label: 'Backend',
     core: ['Node.js', 'Express.js'],
     secondary: [
-      'REST APIs', 'JWT Authentication', 'Authorization', 'Middleware',
-      'Asynchronous Programming',
+      'REST API Design', 'JWT Authentication', 'RBAC', 'Transaction Management',
+      'Asynchronous Processing', 'Multi-Tenant Architecture',
     ],
   },
   {
     label: 'Databases',
     core: ['PostgreSQL', 'Microsoft SQL Server'],
     secondary: [
-      'SQL', 'ORM-based Data Access', 'Relational Database Design',
-      'Indexing', 'Transactions',
+      'SQLite', 'SQL', 'Sequelize', 'Relational Modelling', 'Stored Procedures',
+      'Query Optimization', 'Indexing', 'Transactions', 'Row-Level Locking',
+      'Concurrency Control',
     ],
   },
   {
     label: 'DevOps & Tools',
-    core: ['Git', 'Docker'],
-    secondary: ['GitHub', 'Docker Compose', 'Jenkins (CI/CD)'],
+    core: ['Git', 'Docker', 'Jenkins'],
+    secondary: ['GitHub', 'Microsoft IIS', 'Nginx', 'CI/CD', 'Deployment Automation'],
   },
   {
-    label: 'Additional',
-    core: [],
-    secondary: ['Java', 'Spring Boot', 'Microservices', 'Python'],
+    label: 'AI Integration',
+    core: ['LLM APIs', 'Text-to-SQL'],
+    secondary: ['RAG', 'Embeddings', 'Vector Similarity Search', 'Prompt Context', 'Context-Aware ERP'],
   },
 ];
 

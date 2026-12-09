@@ -1,8 +1,8 @@
 const VALUES = [
-  { label: '~3 Years', sub: 'Professional Experience' },
-  { label: 'React · TS · Node', sub: 'Core Technology Stack' },
-  { label: 'ERP & Workflow', sub: 'Domain Expertise' },
-  { label: 'Full-Stack', sub: 'End-to-End Development' },
+  { label: '3 Years', sub: 'Professional Experience' },
+  { label: 'React · Node · SQL', sub: 'Core Technology Stack' },
+  { label: 'ERP · Inspection · PLM', sub: 'Production Domains' },
+  { label: 'LLMs · Text-to-SQL', sub: 'AI Integration' },
 ];
 
 export default function ValueStrip() {

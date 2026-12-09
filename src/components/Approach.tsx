@@ -11,7 +11,7 @@ const PRINCIPLES = [
       </svg>
     ),
     title: 'Component-Driven Frontend',
-    desc: 'Building reusable, composable UI components in React and TypeScript that scale cleanly across complex ERP interfaces.',
+    desc: 'Building reusable React and TypeScript interfaces with clear state ownership for complex ERP, lifecycle and inspection workflows.',
   },
   {
     icon: (
@@ -43,7 +43,7 @@ const PRINCIPLES = [
       </svg>
     ),
     title: 'Database-Backed Systems',
-    desc: 'Writing SQL with indexing, transactions, and relational design for PostgreSQL and MSSQL to ensure data consistency across multi-step operations.',
+    desc: 'Using relational modelling, indexing, transactions and concurrency control across PostgreSQL and SQL Server to protect data integrity.',
   },
   {
     icon: (

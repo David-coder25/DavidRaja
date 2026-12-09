@@ -36,21 +36,22 @@ export default function About() {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
               <p style={{ color: '#6b7394', lineHeight: 1.8, fontSize: '15px' }}>
-                I'm a Full-Stack Developer with nearly 3 years of experience building enterprise web
-                applications that solve real business problems. My work spans the entire stack —
-                from crafting responsive React/TypeScript interfaces to designing RESTful APIs and
-                working with relational databases.
+                I'm a Full Stack Developer with 3 years of experience designing, developing and
+                maintaining production applications across ERP, product lifecycle management and
+                inspection platforms. My work spans React/TypeScript interfaces, Node.js APIs,
+                relational databases and offline-first mobile systems.
               </p>
               <p style={{ color: '#6b7394', lineHeight: 1.8, fontSize: '15px' }}>
-                I specialize in ERP and workflow-driven applications: systems that handle approval
-                flows, procurement, inventory, and complex multi-step business logic. I understand
-                that these applications need to be reliable, maintainable, and precise.
+                I specialize in multi-tenant architecture and transactional systems: procurement,
+                inventory, production, quality control and approval workflows. I understand that
+                these applications require concurrency control, data integrity and precise rollback
+                handling to remain reliable under real-world use.
               </p>
               <p style={{ color: '#6b7394', lineHeight: 1.8, fontSize: '15px' }}>
-                At ASK Technology, I work across frontend, backend, and database layers — writing
-                SQL with indexing and transactions, implementing JWT authentication, and maintaining
-                CI/CD pipelines with Jenkins. I care about building software that holds up under
-                real-world use.
+                At ASK Technology, I also integrate LLMs into enterprise workflows, including
+                natural-language Text-to-SQL and RAG-based ERP assistance. I have also automated
+                deployment through Jenkins and helped improve release times from approximately
+                45 minutes to 8 minutes.
               </p>
             </div>
 
@@ -87,16 +88,14 @@ export default function About() {
                 zIndex: 2,
               }}
             >
-              <div style={{ color: '#f59e0b', marginBottom: '8px' }}>
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                </svg>
-              </div>
               <div style={{ fontSize: '12px', fontWeight: 600, color: '#eef0f8', marginBottom: '4px', lineHeight: 1.4 }}>
-                Learning & Growth Recognition
+                Bachelor of Engineering
               </div>
               <div className="font-mono-code" style={{ fontSize: '10px', color: '#6b7394' }}>
-                ASK Technology
+                Electronics & Communication
+              </div>
+              <div className="font-mono-code" style={{ fontSize: '9px', color: '#6b7394', marginTop: '4px' }}>
+                DMI Engineering College · 2018–2022
               </div>
             </div>
 
@@ -141,7 +140,7 @@ export default function About() {
                   className="font-display font-black"
                   style={{ fontSize: '28px', color: '#eef0f8', lineHeight: 1 }}
                 >
-                  ~3
+                  3
                 </div>
                 <div
                   className="font-mono-code uppercase"

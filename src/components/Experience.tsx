@@ -1,15 +1,11 @@
 import { useInView } from '../hooks/useInView';
 
-const TECH = ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'MSSQL', 'JWT', 'Jenkins', 'Docker', 'Git'];
+const TECH = ['React.js', 'TypeScript', 'Node.js', 'Express.js', 'PostgreSQL', 'SQL Server', 'JWT', 'LLMs', 'Jenkins', 'Docker'];
 
 const RESPONSIBILITIES = [
-  'Developed and maintained full-stack modules for enterprise ERP and workflow applications, connecting React.js/TypeScript frontends with Node.js/Express.js backend services and relational databases.',
-  'Designed and implemented RESTful APIs supporting CRUD operations, approval processes, and state-based business workflows across procurement and inventory management.',
-  'Implemented JWT-based authentication and authorization; built reusable frontend components with React Router, including pagination and infinite scrolling for large ERP data screens.',
-  'Wrote SQL queries against PostgreSQL and Microsoft SQL Server, applying indexing and transaction handling to maintain data consistency across multi-step workflow operations.',
-  'Enhanced frontend performance on data-heavy ERP screens through lazy loading, code splitting, debouncing, and throttling.',
-  'Maintained Git/GitHub source-control workflows and configured CI/CD pipelines in Jenkins to support consistent build and deployment processes.',
-  'Debugged and resolved issues across frontend, backend, API, and database layers within Agile team workflows.',
+  'Developed and maintained 3+ production applications spanning ERP, product lifecycle management and inspection management across frontend, backend, database and production support.',
+  'Designed complex workflows for procurement, inventory, production, quality control and approvals, emphasizing transactional integrity, multi-tenancy and database performance.',
+  'Built and maintained hosting deployments with Microsoft IIS and Nginx, and developed Jenkins CI/CD pipelines that reduced deployment time from approximately 45 minutes to 8 minutes.',
 ];
 
 export default function Experience() {
@@ -81,7 +77,7 @@ export default function Experience() {
                       className="font-display font-bold mb-1"
                       style={{ fontSize: '24px', color: '#eef0f8' }}
                     >
-                      Software Developer
+                      Full Stack Developer
                     </h3>
                     <div style={{ color: '#6366f1', fontWeight: 600, fontSize: '15px' }}>
                       ASK Technology
@@ -100,7 +96,7 @@ export default function Experience() {
                       alignSelf: 'flex-start',
                     }}
                   >
-                    Nov 2023 – Present
+                    Nov 2023 – Nov 2026
                   </div>
                 </div>
 

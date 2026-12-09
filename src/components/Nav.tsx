@@ -42,7 +42,7 @@ export default function Nav() {
               <button
                 key={link}
                 onClick={() => scrollTo(link)}
-                className="text-sm font-medium transition-colors"
+                className="text-sm font-medium transition-colors cursor-pointer"
                 style={{ color: '#6b7394' }}
                 onMouseEnter={e => (e.currentTarget.style.color = '#eef0f8')}
                 onMouseLeave={e => (e.currentTarget.style.color = '#6b7394')}
