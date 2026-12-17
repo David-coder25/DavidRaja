@@ -12,18 +12,18 @@ export default function Experience() {
   const { ref, inView } = useInView<HTMLDivElement>();
 
   return (
-    <section id="experience" style={{ padding: '96px 0 112px', background: '#0c0f1c' }}>
+    <section id="experience" style={{ padding: '96px 0 112px', background: 'var(--surface)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div ref={ref} className={`section-animate${inView ? ' in-view' : ''}`}>
           <div
             className="font-mono-code uppercase mb-4"
-            style={{ fontSize: '11px', color: '#6366f1', letterSpacing: '0.14em' }}
+            style={{ fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.14em' }}
           >
             Experience
           </div>
           <h2
             className="font-display font-bold mb-16"
-            style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: '#eef0f8' }}
+            style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: 'var(--text)' }}
           >
             Where I've worked
           </h2>
@@ -37,7 +37,7 @@ export default function Experience() {
                 top: 0,
                 bottom: 0,
                 width: '1px',
-                background: 'linear-gradient(to bottom, #6366f1, #1c2240 80%)',
+                background: 'linear-gradient(to bottom, var(--accent), var(--border) 80%)',
               }}
             />
 
@@ -51,8 +51,8 @@ export default function Experience() {
                   width: '11px',
                   height: '11px',
                   borderRadius: '50%',
-                  background: '#6366f1',
-                  boxShadow: '0 0 12px rgba(99,102,241,0.7)',
+                  background: 'var(--accent)',
+                  boxShadow: '0 0 12px rgba(var(--accent-rgb),0.7)',
                 }}
               />
 
@@ -60,13 +60,13 @@ export default function Experience() {
               <div
                 style={{
                   borderRadius: '20px',
-                  border: '1px solid #1c2240',
-                  background: '#111528',
+                  border: '1px solid var(--border)',
+                  background: 'var(--surface-2)',
                   padding: '40px 44px',
                   transition: 'border-color 0.3s',
                 }}
-                onMouseEnter={e => ((e.currentTarget as HTMLDivElement).style.borderColor = 'rgba(99,102,241,0.35)')}
-                onMouseLeave={e => ((e.currentTarget as HTMLDivElement).style.borderColor = '#1c2240')}
+                onMouseEnter={e => ((e.currentTarget as HTMLDivElement).style.borderColor = 'rgba(var(--accent-rgb),0.35)')}
+                onMouseLeave={e => ((e.currentTarget as HTMLDivElement).style.borderColor = 'var(--border)')}
               >
                 {/* Header */}
                 <div
@@ -75,11 +75,11 @@ export default function Experience() {
                   <div>
                     <h3
                       className="font-display font-bold mb-1"
-                      style={{ fontSize: '24px', color: '#eef0f8' }}
+                      style={{ fontSize: '24px', color: 'var(--text)' }}
                     >
                       Full Stack Developer
                     </h3>
-                    <div style={{ color: '#6366f1', fontWeight: 600, fontSize: '15px' }}>
+                    <div style={{ color: 'var(--accent)', fontWeight: 600, fontSize: '15px' }}>
                       ASK Technology
                     </div>
                   </div>
@@ -87,9 +87,9 @@ export default function Experience() {
                     className="font-mono-code"
                     style={{
                       fontSize: '12px',
-                      color: '#6b7394',
-                      background: '#0c0f1c',
-                      border: '1px solid #1c2240',
+                      color: 'var(--muted)',
+                      background: 'var(--surface)',
+                      border: '1px solid var(--border)',
                       borderRadius: '8px',
                       padding: '8px 16px',
                       whiteSpace: 'nowrap',
@@ -110,9 +110,9 @@ export default function Experience() {
                         fontSize: '11px',
                         padding: '4px 10px',
                         borderRadius: '6px',
-                        background: '#0c0f1c',
-                        border: '1px solid #1c2240',
-                        color: '#6b7394',
+                        background: 'var(--surface)',
+                        border: '1px solid var(--border)',
+                        color: 'var(--muted)',
                       }}
                     >
                       {t}
@@ -125,7 +125,7 @@ export default function Experience() {
                   {RESPONSIBILITIES.map((item, i) => (
                     <li
                       key={i}
-                      style={{ display: 'flex', gap: '12px', fontSize: '14px', color: '#6b7394', lineHeight: 1.75 }}
+                      style={{ display: 'flex', gap: '12px', fontSize: '14px', color: 'var(--muted)', lineHeight: 1.75 }}
                     >
                       <span
                         style={{
@@ -133,7 +133,7 @@ export default function Experience() {
                           width: '5px',
                           height: '5px',
                           borderRadius: '50%',
-                          background: '#6366f1',
+                          background: 'var(--accent)',
                           flexShrink: 0,
                         }}
                       />

@@ -21,33 +21,33 @@ export default function About() {
           <div>
             <div
               className="font-mono-code uppercase mb-4"
-              style={{ fontSize: '11px', color: '#6366f1', letterSpacing: '0.14em' }}
+              style={{ fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.14em' }}
             >
               About
             </div>
             <h2
               className="font-display font-bold leading-tight mb-6"
-              style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: '#eef0f8' }}
+              style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: 'var(--text)' }}
             >
               I build things that
               <br />
-              <span style={{ color: '#6b7394' }}>actually work.</span>
+              <span style={{ color: 'var(--muted)' }}>actually work.</span>
             </h2>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-              <p style={{ color: '#6b7394', lineHeight: 1.8, fontSize: '15px' }}>
+              <p style={{ color: 'var(--muted)', lineHeight: 1.8, fontSize: '15px' }}>
                 I'm a Full Stack Developer with 3 years of experience designing, developing and
                 maintaining production applications across ERP, product lifecycle management and
                 inspection platforms. My work spans React/TypeScript interfaces, Node.js APIs,
                 relational databases and offline-first mobile systems.
               </p>
-              <p style={{ color: '#6b7394', lineHeight: 1.8, fontSize: '15px' }}>
+              <p style={{ color: 'var(--muted)', lineHeight: 1.8, fontSize: '15px' }}>
                 I specialize in multi-tenant architecture and transactional systems: procurement,
                 inventory, production, quality control and approval workflows. I understand that
                 these applications require concurrency control, data integrity and precise rollback
                 handling to remain reliable under real-world use.
               </p>
-              <p style={{ color: '#6b7394', lineHeight: 1.8, fontSize: '15px' }}>
+              <p style={{ color: 'var(--muted)', lineHeight: 1.8, fontSize: '15px' }}>
                 At ASK Technology, I also integrate LLMs into enterprise workflows, including
                 natural-language Text-to-SQL and RAG-based ERP assistance. I have also automated
                 deployment through Jenkins and helped improve release times from approximately
@@ -60,11 +60,11 @@ export default function About() {
                 <div key={item.label}>
                   <span
                     className="font-mono-code uppercase block mb-1"
-                    style={{ fontSize: '9px', color: '#6366f1', letterSpacing: '0.14em' }}
+                    style={{ fontSize: '9px', color: 'var(--accent)', letterSpacing: '0.14em' }}
                   >
                     {item.label}
                   </span>
-                  <span style={{ fontSize: '13px', color: '#eef0f8', fontWeight: 500 }}>
+                  <span style={{ fontSize: '13px', color: 'var(--text)', fontWeight: 500 }}>
                     {item.tech}
                   </span>
                 </div>
@@ -82,19 +82,19 @@ export default function About() {
                 right: '0',
                 padding: '16px 18px',
                 borderRadius: '14px',
-                border: '1px solid #1c2240',
-                background: '#0c0f1c',
+                border: '1px solid var(--border)',
+                background: 'var(--surface)',
                 maxWidth: '200px',
                 zIndex: 2,
               }}
             >
-              <div style={{ fontSize: '12px', fontWeight: 600, color: '#eef0f8', marginBottom: '4px', lineHeight: 1.4 }}>
+              <div style={{ fontSize: '12px', fontWeight: 600, color: 'var(--text)', marginBottom: '4px', lineHeight: 1.4 }}>
                 Bachelor of Engineering
               </div>
-              <div className="font-mono-code" style={{ fontSize: '10px', color: '#6b7394' }}>
+              <div className="font-mono-code" style={{ fontSize: '10px', color: 'var(--muted)' }}>
                 Electronics & Communication
               </div>
-              <div className="font-mono-code" style={{ fontSize: '9px', color: '#6b7394', marginTop: '4px' }}>
+              <div className="font-mono-code" style={{ fontSize: '9px', color: 'var(--muted)', marginTop: '4px' }}>
                 DMI Engineering College · 2018–2022
               </div>
             </div>
@@ -107,7 +107,7 @@ export default function About() {
                   position: 'absolute',
                   inset: 0,
                   borderRadius: '50%',
-                  border: '1px solid rgba(99,102,241,0.15)',
+                  border: '1px solid rgba(var(--accent-rgb),0.15)',
                   animation: 'spin-slow 22s linear infinite',
                 }}
               />
@@ -117,7 +117,7 @@ export default function About() {
                   position: 'absolute',
                   inset: '32px',
                   borderRadius: '50%',
-                  border: '1px solid rgba(99,102,241,0.22)',
+                  border: '1px solid rgba(var(--accent-rgb),0.22)',
                   animation: 'spin-slow-rev 15s linear infinite',
                 }}
               />
@@ -127,8 +127,8 @@ export default function About() {
                   position: 'absolute',
                   inset: '72px',
                   borderRadius: '50%',
-                  background: 'linear-gradient(135deg, rgba(99,102,241,0.18), rgba(56,189,248,0.08))',
-                  border: '1px solid rgba(99,102,241,0.35)',
+                  background: 'linear-gradient(135deg, rgba(var(--accent-rgb),0.18), rgba(var(--accent-2-rgb),0.08))',
+                  border: '1px solid rgba(var(--accent-rgb),0.35)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -138,13 +138,13 @@ export default function About() {
               >
                 <div
                   className="font-display font-black"
-                  style={{ fontSize: '28px', color: '#eef0f8', lineHeight: 1 }}
+                  style={{ fontSize: '28px', color: 'var(--text)', lineHeight: 1 }}
                 >
                   3
                 </div>
                 <div
                   className="font-mono-code uppercase"
-                  style={{ fontSize: '8px', color: '#6b7394', letterSpacing: '0.14em' }}
+                  style={{ fontSize: '8px', color: 'var(--muted)', letterSpacing: '0.14em' }}
                 >
                   Years
                 </div>
@@ -159,8 +159,8 @@ export default function About() {
                     width: '8px',
                     height: '8px',
                     borderRadius: '50%',
-                    background: '#6366f1',
-                    boxShadow: '0 0 8px rgba(99,102,241,0.7)',
+                    background: 'var(--accent)',
+                    boxShadow: '0 0 8px rgba(var(--accent-rgb),0.7)',
                     top: `calc(50% + ${Math.sin((deg * Math.PI) / 180) * 128}px - 4px)`,
                     left: `calc(50% + ${Math.cos((deg * Math.PI) / 180) * 128}px - 4px)`,
                   }}
@@ -176,7 +176,7 @@ export default function About() {
                     width: '5px',
                     height: '5px',
                     borderRadius: '50%',
-                    background: '#38bdf8',
+                    background: 'var(--accent-2)',
                     opacity: 0.6,
                     top: `calc(50% + ${Math.sin((deg * Math.PI) / 180) * 96}px - 2.5px)`,
                     left: `calc(50% + ${Math.cos((deg * Math.PI) / 180) * 96}px - 2.5px)`,
@@ -193,14 +193,14 @@ export default function About() {
                 left: '0',
                 padding: '10px 16px',
                 borderRadius: '10px',
-                border: '1px solid #1c2240',
-                background: '#0c0f1c',
+                border: '1px solid var(--border)',
+                background: 'var(--surface)',
               }}
             >
-              <div className="font-mono-code" style={{ fontSize: '10px', color: '#6b7394', marginBottom: '2px', letterSpacing: '0.08em' }}>
+              <div className="font-mono-code" style={{ fontSize: '10px', color: 'var(--muted)', marginBottom: '2px', letterSpacing: '0.08em' }}>
                 Current Employer
               </div>
-              <div style={{ fontSize: '13px', fontWeight: 600, color: '#eef0f8' }}>
+              <div style={{ fontSize: '13px', fontWeight: 600, color: 'var(--text)' }}>
                 ASK Technology
               </div>
             </div>

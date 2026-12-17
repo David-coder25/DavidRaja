@@ -48,14 +48,14 @@ export default function Contact() {
   const { ref, inView } = useInView<HTMLDivElement>();
 
   return (
-    <section id="contact" style={{ padding: '96px 0 112px', background: '#0c0f1c' }}>
+    <section id="contact" style={{ padding: '96px 0 112px', background: 'var(--surface)' }}>
       <div className="max-w-7xl mx-auto px-6">
         <div ref={ref} className={`section-animate${inView ? ' in-view' : ''}`}>
           <div
             style={{
               borderRadius: '24px',
-              border: '1px solid #1c2240',
-              background: '#06080f',
+              border: '1px solid var(--border)',
+              background: 'var(--bg)',
               padding: 'clamp(40px, 6vw, 80px)',
               position: 'relative',
               overflow: 'hidden',
@@ -70,7 +70,7 @@ export default function Contact() {
                 width: '400px',
                 height: '400px',
                 borderRadius: '50%',
-                background: 'radial-gradient(ellipse at center, rgba(99,102,241,0.1) 0%, transparent 70%)',
+                background: 'radial-gradient(ellipse at center, rgba(var(--accent-rgb),0.1) 0%, transparent 70%)',
                 pointerEvents: 'none',
               }}
             />
@@ -80,19 +80,19 @@ export default function Contact() {
               <div>
                 <div
                   className="font-mono-code uppercase mb-4"
-                  style={{ fontSize: '11px', color: '#6366f1', letterSpacing: '0.14em' }}
+                  style={{ fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.14em' }}
                 >
                   Get in Touch
                 </div>
                 <h2
                   className="font-display font-bold leading-tight mb-6"
-                  style={{ fontSize: 'clamp(32px, 4vw, 52px)', color: '#eef0f8' }}
+                  style={{ fontSize: 'clamp(32px, 4vw, 52px)', color: 'var(--text)' }}
                 >
                   Let's build something
                   <br />
-                  <span style={{ color: '#6b7394' }}>meaningful.</span>
+                  <span style={{ color: 'var(--muted)' }}>meaningful.</span>
                 </h2>
-                <p style={{ fontSize: '15px', color: '#6b7394', lineHeight: 1.8, marginBottom: '36px', maxWidth: '420px' }}>
+                <p style={{ fontSize: '15px', color: 'var(--muted)', lineHeight: 1.8, marginBottom: '36px', maxWidth: '420px' }}>
                   I'm open to new opportunities and always happy to connect.
                   Whether you have a role in mind, a project to discuss, or
                   just want to say hello — reach out.
@@ -103,7 +103,7 @@ export default function Contact() {
                     style={{
                       padding: '13px 28px',
                       borderRadius: '10px',
-                      background: '#6366f1',
+                      background: 'var(--accent)',
                       color: '#fff',
                       fontSize: '14px',
                       fontWeight: 600,
@@ -112,11 +112,11 @@ export default function Contact() {
                       transition: 'background 0.2s, transform 0.2s',
                     }}
                     onMouseEnter={e => {
-                      (e.currentTarget as HTMLAnchorElement).style.background = '#4f52c9';
+                      (e.currentTarget as HTMLAnchorElement).style.background = 'var(--accent-hover)';
                       (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-1px)';
                     }}
                     onMouseLeave={e => {
-                      (e.currentTarget as HTMLAnchorElement).style.background = '#6366f1';
+                      (e.currentTarget as HTMLAnchorElement).style.background = 'var(--accent)';
                       (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
                     }}
                   >
@@ -128,8 +128,8 @@ export default function Contact() {
                     style={{
                       padding: '13px 28px',
                       borderRadius: '10px',
-                      border: '1px solid #1c2240',
-                      color: '#eef0f8',
+                      border: '1px solid var(--border)',
+                      color: 'var(--text)',
                       fontSize: '14px',
                       fontWeight: 600,
                       textDecoration: 'none',
@@ -137,12 +137,12 @@ export default function Contact() {
                       transition: 'border-color 0.2s, color 0.2s',
                     }}
                     onMouseEnter={e => {
-                      (e.currentTarget as HTMLAnchorElement).style.borderColor = '#6366f1';
-                      (e.currentTarget as HTMLAnchorElement).style.color = '#a5b4fc';
+                      (e.currentTarget as HTMLAnchorElement).style.borderColor = 'var(--accent)';
+                      (e.currentTarget as HTMLAnchorElement).style.color = 'var(--accent-strong)';
                     }}
                     onMouseLeave={e => {
-                      (e.currentTarget as HTMLAnchorElement).style.borderColor = '#1c2240';
-                      (e.currentTarget as HTMLAnchorElement).style.color = '#eef0f8';
+                      (e.currentTarget as HTMLAnchorElement).style.borderColor = 'var(--border)';
+                      (e.currentTarget as HTMLAnchorElement).style.color = 'var(--text)';
                     }}
                   >
                     Download Resume
@@ -164,20 +164,20 @@ export default function Contact() {
                       gap: '16px',
                       padding: '18px 20px',
                       borderRadius: '14px',
-                      border: '1px solid #1c2240',
-                      background: '#0c0f1c',
+                      border: '1px solid var(--border)',
+                      background: 'var(--surface)',
                       textDecoration: 'none',
                       transition: 'border-color 0.25s, background 0.25s',
                     }}
                     onMouseEnter={e => {
                       const el = e.currentTarget as HTMLAnchorElement;
-                      el.style.borderColor = 'rgba(99,102,241,0.35)';
-                      el.style.background = '#111528';
+                      el.style.borderColor = 'rgba(var(--accent-rgb),0.35)';
+                      el.style.background = 'var(--surface-2)';
                     }}
                     onMouseLeave={e => {
                       const el = e.currentTarget as HTMLAnchorElement;
-                      el.style.borderColor = '#1c2240';
-                      el.style.background = '#0c0f1c';
+                      el.style.borderColor = 'var(--border)';
+                      el.style.background = 'var(--surface)';
                     }}
                   >
                     <div
@@ -185,12 +185,12 @@ export default function Contact() {
                         width: '40px',
                         height: '40px',
                         borderRadius: '10px',
-                        background: 'rgba(99,102,241,0.1)',
-                        border: '1px solid rgba(99,102,241,0.2)',
+                        background: 'rgba(var(--accent-rgb),0.1)',
+                        border: '1px solid rgba(var(--accent-rgb),0.2)',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
-                        color: '#6366f1',
+                        color: 'var(--accent)',
                         flexShrink: 0,
                       }}
                     >
@@ -199,15 +199,15 @@ export default function Contact() {
                     <div>
                       <div
                         className="font-mono-code uppercase"
-                        style={{ fontSize: '9px', color: '#6b7394', letterSpacing: '0.12em', marginBottom: '3px' }}
+                        style={{ fontSize: '9px', color: 'var(--muted)', letterSpacing: '0.12em', marginBottom: '3px' }}
                       >
                         {link.label}
                       </div>
-                      <div style={{ fontSize: '13px', color: '#eef0f8', fontWeight: 500 }}>
+                      <div style={{ fontSize: '13px', color: 'var(--text)', fontWeight: 500 }}>
                         {link.value}
                       </div>
                     </div>
-                    <div style={{ marginLeft: 'auto', color: '#6b7394' }}>
+                    <div style={{ marginLeft: 'auto', color: 'var(--muted)' }}>
                       <svg width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
                         <path d="M3 7h8M7 3l4 4-4 4" />
                       </svg>

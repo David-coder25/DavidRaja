@@ -130,8 +130,8 @@ function ProjectCard({
       className="card-tilt cursor-pointer group"
       style={{
         borderRadius: '20px',
-        border: '1px solid #1c2240',
-        background: '#0c0f1c',
+        border: '1px solid var(--border)',
+        background: 'var(--surface)',
         overflow: 'hidden',
         boxShadow: '0 1px 0 rgba(255,255,255,0.03)',
         animationDelay: `${index * 120}ms`,
@@ -149,7 +149,7 @@ function ProjectCard({
         style={{
           height: '180px',
           background: project.color,
-          borderBottom: '1px solid #1c2240',
+          borderBottom: '1px solid var(--border)',
           position: 'relative',
           overflow: 'hidden',
           display: 'flex',
@@ -166,7 +166,7 @@ function ProjectCard({
           <div>
             <h3
               className="font-display font-bold mb-1"
-              style={{ fontSize: '20px', color: '#eef0f8' }}
+              style={{ fontSize: '20px', color: 'var(--text)' }}
             >
               {project.name}
             </h3>
@@ -193,7 +193,7 @@ function ProjectCard({
           )}
         </div>
 
-        <p style={{ fontSize: '13px', color: '#6b7394', lineHeight: 1.7, marginBottom: '20px', marginTop: '10px' }}>
+        <p style={{ fontSize: '13px', color: 'var(--muted)', lineHeight: 1.7, marginBottom: '20px', marginTop: '10px' }}>
           {project.description}
         </p>
 
@@ -207,9 +207,9 @@ function ProjectCard({
                 fontSize: '10px',
                 padding: '3px 8px',
                 borderRadius: '5px',
-                background: '#111528',
-                border: '1px solid #1c2240',
-                color: '#6b7394',
+                background: 'var(--surface-2)',
+                border: '1px solid var(--border)',
+                color: 'var(--muted)',
                 transition: 'border-color 0.2s, color 0.2s',
               }}
             >
@@ -262,7 +262,7 @@ function ProjectCarousel({ project, staggerIndex }: { project: Project; staggerI
     <div
       role="group"
       aria-label={`${project.name} screenshots`}
-      style={{ position: 'relative', width: '100%', height: '100%', background: '#080b14' }}
+      style={{ position: 'relative', width: '100%', height: '100%', background: 'var(--surface)' }}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -288,8 +288,8 @@ function ProjectCarousel({ project, staggerIndex }: { project: Project; staggerI
             bottom: '10px',
             padding: '4px 7px',
             borderRadius: '5px',
-            background: 'rgba(6,8,15,0.75)',
-            color: '#eef0f8',
+            background: 'rgba(var(--bg-rgb),0.75)',
+            color: 'var(--text)',
             fontSize: '10px',
           }}
         >
@@ -305,32 +305,32 @@ function ProjectVisual({ project }: { project: Project }) {
     return (
       <svg width="260" height="140" viewBox="0 0 260 140" fill="none">
         {/* Mobile outline */}
-        <rect x="90" y="10" width="50" height="90" rx="8" stroke="rgba(56,189,248,0.3)" strokeWidth="1.5" fill="rgba(56,189,248,0.05)" />
-        <rect x="100" y="22" width="30" height="20" rx="3" fill="rgba(56,189,248,0.12)" />
-        <rect x="100" y="48" width="30" height="4" rx="2" fill="rgba(56,189,248,0.2)" />
-        <rect x="100" y="56" width="20" height="4" rx="2" fill="rgba(56,189,248,0.15)" />
-        <rect x="100" y="64" width="25" height="4" rx="2" fill="rgba(56,189,248,0.1)" />
-        <circle cx="115" cy="92" r="3" fill="rgba(56,189,248,0.3)" />
+        <rect x="90" y="10" width="50" height="90" rx="8" stroke="rgba(var(--accent-2-rgb),0.3)" strokeWidth="1.5" fill="rgba(var(--accent-2-rgb),0.05)" />
+        <rect x="100" y="22" width="30" height="20" rx="3" fill="rgba(var(--accent-2-rgb),0.12)" />
+        <rect x="100" y="48" width="30" height="4" rx="2" fill="rgba(var(--accent-2-rgb),0.2)" />
+        <rect x="100" y="56" width="20" height="4" rx="2" fill="rgba(var(--accent-2-rgb),0.15)" />
+        <rect x="100" y="64" width="25" height="4" rx="2" fill="rgba(var(--accent-2-rgb),0.1)" />
+        <circle cx="115" cy="92" r="3" fill="rgba(var(--accent-2-rgb),0.3)" />
 
         {/* Sync arrow */}
-        <path d="M148 55 L175 55" stroke="rgba(56,189,248,0.4)" strokeWidth="1" strokeDasharray="3 2" />
-        <polygon points="175,52 180,55 175,58" fill="rgba(56,189,248,0.5)" />
+        <path d="M148 55 L175 55" stroke="rgba(var(--accent-2-rgb),0.4)" strokeWidth="1" strokeDasharray="3 2" />
+        <polygon points="175,52 180,55 175,58" fill="rgba(var(--accent-2-rgb),0.5)" />
 
         {/* Web panel */}
-        <rect x="183" y="30" width="65" height="50" rx="5" stroke="rgba(56,189,248,0.25)" strokeWidth="1" fill="rgba(56,189,248,0.04)" />
-        <rect x="189" y="38" width="52" height="8" rx="2" fill="rgba(56,189,248,0.12)" />
-        <rect x="189" y="50" width="30" height="3" rx="1" fill="rgba(56,189,248,0.15)" />
-        <rect x="189" y="57" width="40" height="3" rx="1" fill="rgba(56,189,248,0.1)" />
-        <rect x="189" y="64" width="22" height="3" rx="1" fill="rgba(56,189,248,0.08)" />
+        <rect x="183" y="30" width="65" height="50" rx="5" stroke="rgba(var(--accent-2-rgb),0.25)" strokeWidth="1" fill="rgba(var(--accent-2-rgb),0.04)" />
+        <rect x="189" y="38" width="52" height="8" rx="2" fill="rgba(var(--accent-2-rgb),0.12)" />
+        <rect x="189" y="50" width="30" height="3" rx="1" fill="rgba(var(--accent-2-rgb),0.15)" />
+        <rect x="189" y="57" width="40" height="3" rx="1" fill="rgba(var(--accent-2-rgb),0.1)" />
+        <rect x="189" y="64" width="22" height="3" rx="1" fill="rgba(var(--accent-2-rgb),0.08)" />
 
         {/* Wifi symbol */}
-        <path d="M40 60 Q60 40 80 60" stroke="rgba(56,189,248,0.3)" strokeWidth="1.5" fill="none" />
-        <path d="M46 66 Q60 52 74 66" stroke="rgba(56,189,248,0.4)" strokeWidth="1.5" fill="none" />
-        <circle cx="60" cy="72" r="2.5" fill="rgba(56,189,248,0.5)" />
-        <text x="32" y="90" fill="rgba(56,189,248,0.3)" fontSize="8" fontFamily="JetBrains Mono, monospace">Offline-first</text>
+        <path d="M40 60 Q60 40 80 60" stroke="rgba(var(--accent-2-rgb),0.3)" strokeWidth="1.5" fill="none" />
+        <path d="M46 66 Q60 52 74 66" stroke="rgba(var(--accent-2-rgb),0.4)" strokeWidth="1.5" fill="none" />
+        <circle cx="60" cy="72" r="2.5" fill="rgba(var(--accent-2-rgb),0.5)" />
+        <text x="32" y="90" fill="rgba(var(--accent-2-rgb),0.3)" fontSize="8" fontFamily="JetBrains Mono, monospace">Offline-first</text>
 
         {/* Bottom label */}
-        <text x="74" y="118" fill="rgba(56,189,248,0.35)" fontSize="8" fontFamily="JetBrains Mono, monospace">Auto-sync · FCM · Reports</text>
+        <text x="74" y="118" fill="rgba(var(--accent-2-rgb),0.35)" fontSize="8" fontFamily="JetBrains Mono, monospace">Auto-sync · FCM · Reports</text>
       </svg>
     );
   }
@@ -347,28 +347,28 @@ function ProjectVisual({ project }: { project: Project }) {
               width="40"
               height="28"
               rx="5"
-              fill={i === 2 ? 'rgba(99,102,241,0.2)' : 'rgba(99,102,241,0.08)'}
-              stroke={i === 2 ? 'rgba(99,102,241,0.5)' : 'rgba(99,102,241,0.2)'}
+              fill={i === 2 ? 'rgba(var(--accent-rgb),0.2)' : 'rgba(var(--accent-rgb),0.08)'}
+              stroke={i === 2 ? 'rgba(var(--accent-rgb),0.5)' : 'rgba(var(--accent-rgb),0.2)'}
               strokeWidth="1"
             />
             <text
               x={35 + i * 48}
               y="33"
               textAnchor="middle"
-              fill={i === 2 ? 'rgba(99,102,241,0.9)' : 'rgba(99,102,241,0.5)'}
+              fill={i === 2 ? 'rgba(var(--accent-rgb),0.9)' : 'rgba(var(--accent-rgb),0.5)'}
               fontSize="6"
               fontFamily="JetBrains Mono, monospace"
             >
               {step}
             </text>
             {i < 4 && (
-              <path d={`M ${55 + i * 48} 34 L ${63 + i * 48} 34`} stroke="rgba(99,102,241,0.3)" strokeWidth="1" />
+              <path d={`M ${55 + i * 48} 34 L ${63 + i * 48} 34`} stroke="rgba(var(--accent-rgb),0.3)" strokeWidth="1" />
             )}
           </g>
         ))}
 
         {/* Procurement row */}
-        <text x="15" y="72" fill="rgba(99,102,241,0.35)" fontSize="7" fontFamily="JetBrains Mono, monospace">PROCUREMENT</text>
+        <text x="15" y="72" fill="rgba(var(--accent-rgb),0.35)" fontSize="7" fontFamily="JetBrains Mono, monospace">PROCUREMENT</text>
         {['PO', 'Receipt', 'QC', 'Stock'].map((step, i) => (
           <g key={step}>
             <rect
@@ -377,27 +377,27 @@ function ProjectVisual({ project }: { project: Project }) {
               width="52"
               height="24"
               rx="4"
-              fill="rgba(99,102,241,0.06)"
-              stroke="rgba(99,102,241,0.18)"
+              fill="rgba(var(--accent-rgb),0.06)"
+              stroke="rgba(var(--accent-rgb),0.18)"
               strokeWidth="1"
             />
             <text
               x={41 + i * 60}
               y="95"
               textAnchor="middle"
-              fill="rgba(99,102,241,0.5)"
+              fill="rgba(var(--accent-rgb),0.5)"
               fontSize="7"
               fontFamily="JetBrains Mono, monospace"
             >
               {step}
             </text>
             {i < 3 && (
-              <path d={`M ${67 + i * 60} 92 L ${75 + i * 60} 92`} stroke="rgba(99,102,241,0.2)" strokeWidth="1" />
+              <path d={`M ${67 + i * 60} 92 L ${75 + i * 60} 92`} stroke="rgba(var(--accent-rgb),0.2)" strokeWidth="1" />
             )}
           </g>
         ))}
 
-        <text x="74" y="120" fill="rgba(99,102,241,0.3)" fontSize="7" fontFamily="JetBrains Mono, monospace">PostgreSQL · ORM · TypeScript</text>
+        <text x="74" y="120" fill="rgba(var(--accent-rgb),0.3)" fontSize="7" fontFamily="JetBrains Mono, monospace">PostgreSQL · ORM · TypeScript</text>
       </svg>
     );
   }
@@ -433,7 +433,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
   return (
     <div
       className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto"
-      style={{ background: 'rgba(6,8,15,0.92)', backdropFilter: 'blur(20px)', padding: '48px 24px' }}
+      style={{ background: 'rgba(var(--bg-rgb),0.92)', backdropFilter: 'blur(20px)', padding: '48px 24px' }}
       onClick={e => e.target === e.currentTarget && onClose()}
     >
       <div
@@ -441,8 +441,8 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
           width: '100%',
           maxWidth: '760px',
           borderRadius: '24px',
-          border: '1px solid #1c2240',
-          background: '#0c0f1c',
+          border: '1px solid var(--border)',
+          background: 'var(--surface)',
           overflow: 'hidden',
         }}
       >
@@ -451,7 +451,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
           style={{
             height: '200px',
             background: project.color,
-            borderBottom: '1px solid #1c2240',
+            borderBottom: '1px solid var(--border)',
             position: 'relative',
             display: 'flex',
             alignItems: 'center',
@@ -466,9 +466,9 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
               width: '36px',
               height: '36px',
               borderRadius: '10px',
-              border: '1px solid #1c2240',
-              background: 'rgba(6,8,15,0.7)',
-              color: '#6b7394',
+              border: '1px solid var(--border)',
+              background: 'rgba(var(--bg-rgb),0.7)',
+              color: 'var(--muted)',
               cursor: 'pointer',
               display: 'flex',
               alignItems: 'center',
@@ -492,7 +492,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
           </div>
           <h2
             className="font-display font-bold mb-6"
-            style={{ fontSize: '32px', color: '#eef0f8' }}
+            style={{ fontSize: '32px', color: 'var(--text)' }}
           >
             {project.name}
           </h2>
@@ -507,9 +507,9 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
                   fontSize: '11px',
                   padding: '4px 10px',
                   borderRadius: '6px',
-                  background: 'rgba(99,102,241,0.08)',
-                  border: '1px solid rgba(99,102,241,0.25)',
-                  color: '#a5b4fc',
+                  background: 'rgba(var(--accent-rgb),0.08)',
+                  border: '1px solid rgba(var(--accent-rgb),0.25)',
+                  color: 'var(--accent-strong)',
                 }}
               >
                 {t}
@@ -525,7 +525,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
             <div>
               <h4
                 className="font-display font-semibold mb-3"
-                style={{ fontSize: '15px', color: '#eef0f8' }}
+                style={{ fontSize: '15px', color: 'var(--text)' }}
               >
                 Key Functionality
               </h4>
@@ -533,7 +533,7 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
                 {project.highlights.map((h, i) => (
                   <li
                     key={i}
-                    style={{ display: 'flex', gap: '10px', fontSize: '14px', color: '#6b7394', lineHeight: 1.65 }}
+                    style={{ display: 'flex', gap: '10px', fontSize: '14px', color: 'var(--muted)', lineHeight: 1.65 }}
                   >
                     <span
                       style={{
@@ -564,11 +564,11 @@ function Section({ title, content }: { title: string; content: string }) {
     <div>
       <h4
         className="font-display font-semibold mb-2"
-        style={{ fontSize: '15px', color: '#eef0f8' }}
+        style={{ fontSize: '15px', color: 'var(--text)' }}
       >
         {title}
       </h4>
-      <p style={{ fontSize: '14px', color: '#6b7394', lineHeight: 1.8 }}>{content}</p>
+      <p style={{ fontSize: '14px', color: 'var(--muted)', lineHeight: 1.8 }}>{content}</p>
     </div>
   );
 }
@@ -584,18 +584,18 @@ export default function Projects() {
           <div ref={ref} className={`section-animate${inView ? ' in-view' : ''}`}>
             <div
               className="font-mono-code uppercase mb-4"
-              style={{ fontSize: '11px', color: '#6366f1', letterSpacing: '0.14em' }}
+              style={{ fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.14em' }}
             >
               Projects
             </div>
             <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-14">
               <h2
                 className="font-display font-bold"
-                style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: '#eef0f8' }}
+                style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: 'var(--text)' }}
               >
                 Featured work
               </h2>
-              <p style={{ fontSize: '14px', color: '#6b7394', maxWidth: '340px', lineHeight: 1.7 }}>
+              <p style={{ fontSize: '14px', color: 'var(--muted)', maxWidth: '340px', lineHeight: 1.7 }}>
                 Real enterprise applications built across the full stack. Click any card to see the full case study.
               </p>
             </div>

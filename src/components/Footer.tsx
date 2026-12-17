@@ -14,8 +14,8 @@ export default function Footer() {
   return (
     <footer
       style={{
-        borderTop: '1px solid #1c2240',
-        background: '#06080f',
+        borderTop: '1px solid var(--border)',
+        background: 'var(--bg)',
         padding: '48px 0 32px',
       }}
     >
@@ -25,17 +25,17 @@ export default function Footer() {
           <div>
             <div
               className="font-display font-bold mb-2"
-              style={{ fontSize: '20px', color: '#eef0f8' }}
+              style={{ fontSize: '20px', color: 'var(--text)' }}
             >
               David Raja
             </div>
             <div
               className="font-mono-code uppercase mb-4"
-              style={{ fontSize: '10px', color: '#6b7394', letterSpacing: '0.12em' }}
+              style={{ fontSize: '10px', color: 'var(--muted)', letterSpacing: '0.12em' }}
             >
               Full-Stack Developer
             </div>
-            <p style={{ fontSize: '13px', color: '#6b7394', lineHeight: 1.7, maxWidth: '260px' }}>
+            <p style={{ fontSize: '13px', color: 'var(--muted)', lineHeight: 1.7, maxWidth: '260px' }}>
               Building ERP, lifecycle and inspection platforms with React, TypeScript, Node.js and scalable databases.
             </p>
           </div>
@@ -44,7 +44,7 @@ export default function Footer() {
           <div>
             <div
               className="font-mono-code uppercase mb-5"
-              style={{ fontSize: '9px', color: '#6b7394', letterSpacing: '0.14em' }}
+              style={{ fontSize: '9px', color: 'var(--muted)', letterSpacing: '0.14em' }}
             >
               Navigation
             </div>
@@ -55,7 +55,7 @@ export default function Footer() {
                   onClick={() => scrollTo(link)}
                   style={{
                     fontSize: '13px',
-                    color: '#6b7394',
+                    color: 'var(--muted)',
                     background: 'none',
                     border: 'none',
                     cursor: 'pointer',
@@ -63,8 +63,8 @@ export default function Footer() {
                     textAlign: 'left',
                     transition: 'color 0.2s',
                   }}
-                  onMouseEnter={e => ((e.currentTarget as HTMLButtonElement).style.color = '#eef0f8')}
-                  onMouseLeave={e => ((e.currentTarget as HTMLButtonElement).style.color = '#6b7394')}
+                  onMouseEnter={e => ((e.currentTarget as HTMLButtonElement).style.color = 'var(--text)')}
+                  onMouseLeave={e => ((e.currentTarget as HTMLButtonElement).style.color = 'var(--muted)')}
                 >
                   {link}
                 </button>
@@ -76,7 +76,7 @@ export default function Footer() {
           <div>
             <div
               className="font-mono-code uppercase mb-5"
-              style={{ fontSize: '9px', color: '#6b7394', letterSpacing: '0.14em' }}
+              style={{ fontSize: '9px', color: 'var(--muted)', letterSpacing: '0.14em' }}
             >
               Connect
             </div>
@@ -89,12 +89,12 @@ export default function Footer() {
                   rel="noreferrer"
                   style={{
                     fontSize: '13px',
-                    color: '#6b7394',
+                    color: 'var(--muted)',
                     textDecoration: 'none',
                     transition: 'color 0.2s',
                   }}
-                  onMouseEnter={e => ((e.currentTarget as HTMLAnchorElement).style.color = '#a5b4fc')}
-                  onMouseLeave={e => ((e.currentTarget as HTMLAnchorElement).style.color = '#6b7394')}
+                  onMouseEnter={e => ((e.currentTarget as HTMLAnchorElement).style.color = 'var(--accent-strong)')}
+                  onMouseLeave={e => ((e.currentTarget as HTMLAnchorElement).style.color = 'var(--muted)')}
                 >
                   {link.label}
                 </a>
@@ -106,7 +106,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div
           style={{
-            borderTop: '1px solid #1c2240',
+            borderTop: '1px solid var(--border)',
             paddingTop: '24px',
             display: 'flex',
             flexDirection: 'column',
@@ -116,13 +116,13 @@ export default function Footer() {
         >
           <p
             className="font-mono-code"
-            style={{ fontSize: '11px', color: '#6b7394' }}
+            style={{ fontSize: '11px', color: 'var(--muted)' }}
           >
             © {new Date().getFullYear()} David Raja. All rights reserved.
           </p>
           <p
             className="font-mono-code"
-            style={{ fontSize: '11px', color: '#6b7394' }}
+            style={{ fontSize: '11px', color: 'var(--muted)' }}
           >
             React.js · TypeScript · Node.js · Express.js
           </p>

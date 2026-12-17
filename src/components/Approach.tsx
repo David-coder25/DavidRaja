@@ -95,17 +95,17 @@ export default function Approach() {
         <div ref={ref} className={`section-animate${inView ? ' in-view' : ''}`}>
           <div
             className="font-mono-code uppercase mb-4"
-            style={{ fontSize: '11px', color: '#6366f1', letterSpacing: '0.14em' }}
+            style={{ fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.14em' }}
           >
             Engineering Approach
           </div>
           <h2
             className="font-display font-bold mb-4"
-            style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: '#eef0f8' }}
+            style={{ fontSize: 'clamp(32px, 4vw, 48px)', color: 'var(--text)' }}
           >
             How I build software
           </h2>
-          <p style={{ fontSize: '15px', color: '#6b7394', maxWidth: '520px', lineHeight: 1.75, marginBottom: '56px' }}>
+          <p style={{ fontSize: '15px', color: 'var(--muted)', maxWidth: '520px', lineHeight: 1.75, marginBottom: '56px' }}>
             The principles that guide my day-to-day engineering work, drawn from building real enterprise applications.
           </p>
 
@@ -115,20 +115,20 @@ export default function Approach() {
                 key={i}
                 style={{
                   borderRadius: '16px',
-                  border: '1px solid #1c2240',
-                  background: '#0c0f1c',
+                  border: '1px solid var(--border)',
+                  background: 'var(--surface)',
                   padding: '24px',
                   transition: 'border-color 0.3s, background 0.3s',
                 }}
                 onMouseEnter={e => {
                   const el = e.currentTarget as HTMLDivElement;
-                  el.style.borderColor = 'rgba(99,102,241,0.3)';
-                  el.style.background = '#111528';
+                  el.style.borderColor = 'rgba(var(--accent-rgb),0.3)';
+                  el.style.background = 'var(--surface-2)';
                 }}
                 onMouseLeave={e => {
                   const el = e.currentTarget as HTMLDivElement;
-                  el.style.borderColor = '#1c2240';
-                  el.style.background = '#0c0f1c';
+                  el.style.borderColor = 'var(--border)';
+                  el.style.background = 'var(--surface)';
                 }}
               >
                 <div
@@ -136,12 +136,12 @@ export default function Approach() {
                     width: '40px',
                     height: '40px',
                     borderRadius: '10px',
-                    background: 'rgba(99,102,241,0.1)',
-                    border: '1px solid rgba(99,102,241,0.2)',
+                    background: 'rgba(var(--accent-rgb),0.1)',
+                    border: '1px solid rgba(var(--accent-rgb),0.2)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#6366f1',
+                    color: 'var(--accent)',
                     marginBottom: '16px',
                   }}
                 >
@@ -149,11 +149,11 @@ export default function Approach() {
                 </div>
                 <h3
                   className="font-display font-semibold mb-2"
-                  style={{ fontSize: '14px', color: '#eef0f8', lineHeight: 1.4 }}
+                  style={{ fontSize: '14px', color: 'var(--text)', lineHeight: 1.4 }}
                 >
                   {p.title}
                 </h3>
-                <p style={{ fontSize: '12px', color: '#6b7394', lineHeight: 1.7 }}>
+                <p style={{ fontSize: '12px', color: 'var(--muted)', lineHeight: 1.7 }}>
                   {p.desc}
                 </p>
               </div>

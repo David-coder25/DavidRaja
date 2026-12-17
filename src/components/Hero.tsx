@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import HeroScene from './HeroScene';
 
 const SOCIAL_LINKS = [
@@ -23,20 +24,20 @@ const SOCIAL_LINKS = [
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex items-center overflow-hidden">
+    <section id="home" className="hero-section relative min-h-screen flex items-center overflow-hidden">
       {/* Background radial */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
-          background: 'radial-gradient(ellipse 60% 70% at 72% 50%, rgba(99,102,241,0.09) 0%, transparent 70%)',
+          background: 'radial-gradient(ellipse 60% 70% at 72% 50%, rgba(var(--accent-rgb),0.11) 0%, transparent 70%)',
         }}
       />
 
       <div className="relative max-w-7xl mx-auto px-6 w-full pt-28 pb-20">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-6 items-center min-h-[calc(100vh-9rem)]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-6 items-center min-h-[calc(100svh-9rem)]">
 
           {/* Left: Content */}
-          <div className="flex flex-col gap-7">
+          <div className="relative z-10 flex flex-col gap-6">
             {/* Status label */}
             <div className="flex items-center gap-2.5">
               <span
@@ -45,37 +46,28 @@ export default function Hero() {
                   width: '7px',
                   height: '7px',
                   borderRadius: '50%',
-                  background: '#6366f1',
-                  boxShadow: '0 0 8px rgba(99,102,241,0.9)',
+                  background: 'var(--accent)',
+                  boxShadow: '0 0 8px rgba(var(--accent-rgb),0.9)',
                   animation: 'pulse-ring 2.5s ease-in-out infinite',
                 }}
               />
               <span
                 className="font-mono-code uppercase"
-                style={{ fontSize: '11px', color: '#6366f1', letterSpacing: '0.14em' }}
+                style={{ fontSize: '11px', color: 'var(--accent)', letterSpacing: '0.14em' }}
               >
                 Full-Stack Developer
               </span>
             </div>
 
             {/* Name */}
-            <div>
+            <div className="hero-name-wrap">
               <h1
-                className="font-display leading-none tracking-tight"
-                style={{ fontSize: 'clamp(52px, 8vw, 88px)', fontWeight: 900, color: '#eef0f8' }}
+                className="hero-name font-display tracking-tight"
               >
                 David
               </h1>
               <h1
-                className="font-display leading-none tracking-tight"
-                style={{
-                  fontSize: 'clamp(52px, 8vw, 88px)',
-                  fontWeight: 900,
-                  background: 'linear-gradient(120deg, #818cf8, #6366f1 40%, #38bdf8)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  backgroundClip: 'text',
-                }}
+                className="hero-name hero-name--accent font-display tracking-tight"
               >
                 Raja
               </h1>
@@ -91,9 +83,9 @@ export default function Hero() {
                     fontSize: '11px',
                     padding: '5px 12px',
                     borderRadius: '6px',
-                    background: 'rgba(99,102,241,0.1)',
-                    border: '1px solid rgba(99,102,241,0.28)',
-                    color: '#a5b4fc',
+                    background: 'rgba(var(--accent-rgb),0.1)',
+                    border: '1px solid rgba(var(--accent-rgb),0.28)',
+                    color: 'var(--accent-strong)',
                     letterSpacing: '0.04em',
                   }}
                 >
@@ -103,7 +95,7 @@ export default function Hero() {
             </div>
 
             {/* Description */}
-            <p style={{ color: '#6b7394', fontSize: '17px', lineHeight: 1.75, maxWidth: '480px' }}>
+            <p className="hero-description">
               Building production ERP, lifecycle and inspection platforms with React, TypeScript,
               Node.js and relational databases. 3 years of experience across multi-tenant systems,
               transactional workflows and LLM-powered applications.
@@ -112,25 +104,24 @@ export default function Hero() {
             {/* Social links */}
             <div className="flex items-center gap-5">
               {SOCIAL_LINKS.map((link, i) => (
-                <>
+                <Fragment key={link.label}>
                   {i > 0 && (
-                    <span key={`sep-${i}`} style={{ width: '1px', height: '14px', background: '#1c2240' }} />
+                    <span style={{ width: '1px', height: '14px', background: 'var(--border)' }} />
                   )}
                   <a
-                    key={link.label}
                     href={link.href}
                     target={link.href !== '#' ? '_blank' : undefined}
                     rel="noreferrer"
                     className="flex items-center gap-1.5 text-sm font-medium transition-colors"
-                    style={{ color: '#6b7394' }}
-                    onMouseEnter={e => (e.currentTarget.style.color = '#a5b4fc')}
-                    onMouseLeave={e => (e.currentTarget.style.color = '#6b7394')}
+                    style={{ color: 'var(--muted)' }}
+                    onMouseEnter={e => (e.currentTarget.style.color = 'var(--accent-strong)')}
+                    onMouseLeave={e => (e.currentTarget.style.color = 'var(--muted)')}
                     aria-label={link.label}
                   >
                     {link.icon}
                     {link.label}
                   </a>
-                </>
+                </Fragment>
               ))}
             </div>
 
@@ -142,18 +133,18 @@ export default function Hero() {
                 style={{
                   padding: '13px 28px',
                   borderRadius: '10px',
-                  background: '#6366f1',
+                  background: 'var(--accent)',
                   color: '#fff',
                   fontSize: '14px',
                   border: 'none',
                   cursor: 'pointer',
                 }}
                 onMouseEnter={e => {
-                  (e.currentTarget as HTMLButtonElement).style.background = '#4f52c9';
+                  (e.currentTarget as HTMLButtonElement).style.background = 'var(--accent-hover)';
                   (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(-1px)';
                 }}
                 onMouseLeave={e => {
-                  (e.currentTarget as HTMLButtonElement).style.background = '#6366f1';
+                  (e.currentTarget as HTMLButtonElement).style.background = 'var(--accent)';
                   (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(0)';
                 }}
               >
@@ -166,8 +157,8 @@ export default function Hero() {
                 style={{
                   padding: '13px 28px',
                   borderRadius: '10px',
-                  border: '1px solid #1c2240',
-                  color: '#eef0f8',
+                  border: '1px solid var(--border)',
+                  color: 'var(--text)',
                   fontSize: '14px',
                   background: 'transparent',
                   cursor: 'pointer',
@@ -175,12 +166,12 @@ export default function Hero() {
                   display: 'inline-block',
                 }}
                 onMouseEnter={e => {
-                  (e.currentTarget as HTMLAnchorElement).style.borderColor = '#6366f1';
-                  (e.currentTarget as HTMLAnchorElement).style.color = '#a5b4fc';
+                  (e.currentTarget as HTMLAnchorElement).style.borderColor = 'var(--accent)';
+                  (e.currentTarget as HTMLAnchorElement).style.color = 'var(--accent-strong)';
                 }}
                 onMouseLeave={e => {
-                  (e.currentTarget as HTMLAnchorElement).style.borderColor = '#1c2240';
-                  (e.currentTarget as HTMLAnchorElement).style.color = '#eef0f8';
+                  (e.currentTarget as HTMLAnchorElement).style.borderColor = 'var(--border)';
+                  (e.currentTarget as HTMLAnchorElement).style.color = 'var(--text)';
                 }}
               >
                 Download Resume
@@ -189,7 +180,7 @@ export default function Hero() {
           </div>
 
           {/* Right: 3D Scene */}
-          <div className="hidden lg:block" style={{ height: '520px', position: 'relative' }}>
+          <div className="hero-scene-wrap">
             <HeroScene />
           </div>
         </div>
@@ -200,19 +191,19 @@ export default function Hero() {
         className="absolute bottom-0 left-0 right-0 pointer-events-none"
         style={{
           height: '120px',
-          background: 'linear-gradient(to top, #06080f, transparent)',
+          background: 'linear-gradient(to top, var(--bg), transparent)',
         }}
       />
 
       {/* Scroll hint */}
       <div
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        className="hero-scroll-hint absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
         style={{ opacity: 0.4 }}
       >
-        <span className="font-mono-code" style={{ fontSize: '10px', color: '#6b7394', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
+        <span className="font-mono-code" style={{ fontSize: '10px', color: 'var(--muted)', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
           Scroll
         </span>
-        <div style={{ width: '1px', height: '28px', background: 'linear-gradient(to bottom, #6b7394, transparent)' }} />
+        <div style={{ width: '1px', height: '28px', background: 'linear-gradient(to bottom, var(--muted), transparent)' }} />
       </div>
     </section>
   );
